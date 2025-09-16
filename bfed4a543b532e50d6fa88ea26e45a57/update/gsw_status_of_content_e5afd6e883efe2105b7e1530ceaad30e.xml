@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="gsw_status_of_content">
+    <gsw_status_of_content action="INSERT_OR_UPDATE">
+        <best_practice_allowed_ever>0</best_practice_allowed_ever>
+        <checksum/>
+        <content display_value="Set up admin group">d98fbcb80f782010310be3d1df767e36</content>
+        <effective_weight>1</effective_weight>
+        <more_info_visited>false</more_info_visited>
+        <previous_status>0</previous_status>
+        <progress>0</progress>
+        <related_log_entry display_value="08-20-2025 14:24:13">21afd6e883efe2105b7e1530ceaad30e</related_log_entry>
+        <status>0</status>
+        <sys_class_name>gsw_status_of_content</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-20 21:24:13</sys_created_on>
+        <sys_id>e5afd6e883efe2105b7e1530ceaad30e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>0</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>gsw_status_of_content_e5afd6e883efe2105b7e1530ceaad30e</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-20 21:24:13</sys_updated_on>
+    </gsw_status_of_content>
+</record_update>

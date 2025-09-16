@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Related Records" section_id="5a7b557683efa2105b7e1530ceaad373" sys_domain="global" table="x_cdogs_ssp_case_dgs" version="3" view="case">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>incident</element>
+            <position>0</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>9a7b557683efa2105b7e1530ceaad374</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>problem</element>
+            <position>1</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>927b557683efa2105b7e1530ceaad376</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>process_flow.xml</element>
+            <position>2</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>927b557683efa2105b7e1530ceaad375</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter display_value="Process Flow">da914cf08f3231009ac5cb1895e5e0b1</sys_ui_formatter>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type>formatter</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>9a7b557683efa2105b7e1530ceaad376</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>change</element>
+            <position>4</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>9a7b557683efa2105b7e1530ceaad375</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>caused_by</element>
+            <position>5</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_id>927b557683efa2105b7e1530ceaad377</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Related Records</caption>
+            <header>false</header>
+            <name>x_cdogs_ssp_case_dgs</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5a7b557683efa2105b7e1530ceaad373</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_cdogs_ssp_case_dgs</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+            <sys_update_name>sys_ui_section_5a7b557683efa2105b7e1530ceaad373</sys_update_name>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Case" name="case">cd9c8e2b830b22105b7e1530ceaad353</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

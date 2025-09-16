@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom">
+    <sc_cat_item_user_criteria_mtom action="DELETE">
+        <sc_cat_item display_value="SSP Cases">425c783a832fa2105b7e1530ceaad3b7</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-28 15:52:02</sys_created_on>
+        <sys_id>a950e2c383ab26105b7e1530ceaad373</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SSP Cases.Users with 'sn_customerservice.customer' role</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_a950e2c383ab26105b7e1530ceaad373</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-28 15:52:02</sys_updated_on>
+        <user_criteria display_value="Users with 'sn_customerservice.customer' role">ceada52177a000102bc4914f58106106</user_criteria>
+    </sc_cat_item_user_criteria_mtom>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</application>
+        <file_path/>
+        <instance_id>20a42348db12f918ba7f684e1396191d</instance_id>
+        <instance_name>dev198398</instance_name>
+        <name>sc_cat_item_user_criteria_mtom_a950e2c383ab26105b7e1530ceaad373</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_mtom"><sc_cat_item_user_criteria_mtom action="INSERT_OR_UPDATE"><sc_cat_item display_value="SSP Cases">425c783a832fa2105b7e1530ceaad3b7</sc_cat_item><sys_class_name>sc_cat_item_user_criteria_mtom</sys_class_name><sys_created_by>Ravi.Ganivada</sys_created_by><sys_created_on>2025-08-28 15:52:02</sys_created_on><sys_id>a950e2c383ab26105b7e1530ceaad373</sys_id><sys_mod_count>0</sys_mod_count><sys_name>SSP Cases.Users with 'sn_customerservice.customer' role</sys_name><sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package><sys_policy/><sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope><sys_update_name>sc_cat_item_user_criteria_mtom_a950e2c383ab26105b7e1530ceaad373</sys_update_name><sys_updated_by>Ravi.Ganivada</sys_updated_by><sys_updated_on>2025-08-28 15:52:02</sys_updated_on><user_criteria display_value="Users with 'sn_customerservice.customer' role">ceada52177a000102bc4914f58106106</user_criteria></sc_cat_item_user_criteria_mtom></record_update>]]></payload>
+        <payload_hash>-286105445</payload_hash>
+        <record_name>SSP Cases.Users with 'sn_customerservice.customer' role</record_name>
+        <reverted_from/>
+        <source>870cb0b6832fa2105b7e1530ceaad37a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-28 15:52:02</sys_created_on>
+        <sys_id>e550aa0783ab26105b7e1530ceaad31b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198f160ff850000001</sys_recorded_at>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-28 15:52:02</sys_updated_on>
+        <type>Catalog Item Available for</type>
+        <update_guid>a950aa0777ab26108fd35191028f921a</update_guid>
+        <update_guid_history>a950aa0777ab26108fd35191028f921a:-286105445</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="SSP Cases.Users with 'sn_customerservice.customer' role">10047ecf83eb26105b7e1530ceaad386</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-28 17:17:58</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_user_criteria_mtom">sc_cat_item_user_criteria_mtom</sys_db_object>
+        <sys_id>05dc5cb7f8ff489480b40c493c7a6de4</sys_id>
+        <sys_metadata>a950e2c383ab26105b7e1530ceaad373</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SSP Cases.Users with 'sn_customerservice.customer' role</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_scope_delete display_value="">2ff9896806a349f68c634c0f4dfd98e1</sys_scope_delete>
+        <sys_update_name>sc_cat_item_user_criteria_mtom_a950e2c383ab26105b7e1530ceaad373</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_user_criteria_mtom_a950e2c383ab26105b7e1530ceaad373">e550aa0783ab26105b7e1530ceaad31b</sys_update_version>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-28 17:17:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

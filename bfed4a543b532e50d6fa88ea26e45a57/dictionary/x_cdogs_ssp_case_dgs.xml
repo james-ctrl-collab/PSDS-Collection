@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1e71ba543b936e50d6fa88ea26e45a2a" extends="x_cdogs_dgs_case_psds" label="SSP Case" max_length="40" name="x_cdogs_ssp_case_dgs" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="your comments" max_length="1000" name="your_comments" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Please specify your request" max_length="100" name="please_specify_your_request" type="string"/>
+    </element>
+</database>

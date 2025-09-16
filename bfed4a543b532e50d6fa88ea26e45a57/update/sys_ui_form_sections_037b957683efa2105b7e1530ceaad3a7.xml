@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="037b957683efa2105b7e1530ceaad3a7" sys_domain="global" table="x_cdogs_ssp_case_dgs" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>837b957683efa2105b7e1530ceaad3c7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Outsourced Customer Service" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">037b957683efa2105b7e1530ceaad3a7</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">c37b957683efa2105b7e1530ceaad3b7</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>037b957683efa2105b7e1530ceaad3cf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Outsourced Customer Service" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">037b957683efa2105b7e1530ceaad3a7</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">0b7b957683efa2105b7e1530ceaad3c7</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0f7b957683efa2105b7e1530ceaad3b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Outsourced Customer Service" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">037b957683efa2105b7e1530ceaad3a7</sys_ui_form>
+            <sys_ui_section caption="Closure information" display_value="Closure information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">cb7b957683efa2105b7e1530ceaad3a9</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4f7b957683efa2105b7e1530ceaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Outsourced Customer Service" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">037b957683efa2105b7e1530ceaad3a7</sys_ui_form>
+            <sys_ui_section caption="Major Case Information" display_value="Major Case Information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="2a28b0f97393001022139a1ee2f6a7d1">837b957683efa2105b7e1530ceaad3b2</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:44</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_cdogs_ssp_case_dgs</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:44</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>037b957683efa2105b7e1530ceaad3a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>2a28b0f97393001022139a1ee2f6a7d1</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+            <sys_update_name>sys_ui_form_sections_037b957683efa2105b7e1530ceaad3a7</sys_update_name>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:44</sys_updated_on>
+            <sys_user/>
+            <view display_value="Outsourced Customer Service" name="outsourced_customer_service">2a28b0f97393001022139a1ee2f6a7d1</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

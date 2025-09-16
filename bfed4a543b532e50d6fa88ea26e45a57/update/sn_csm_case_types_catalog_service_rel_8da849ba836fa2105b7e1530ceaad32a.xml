@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_csm_case_types_catalog_service_rel">
+    <sn_csm_case_types_catalog_service_rel action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Ask a SSP Question">425c783a832fa2105b7e1530ceaad3b7</catalog_item>
+        <service display_value="SSP Cases">91bafd28832fe2105b7e1530ceaad377</service>
+        <sys_class_name>sn_csm_case_types_catalog_service_rel</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-27 14:50:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8da849ba836fa2105b7e1530ceaad32a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>sn_csm_case_types_catalog_service_rel_8da849ba836fa2105b7e1530ceaad32a</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-27 14:50:29</sys_updated_on>
+    </sn_csm_case_types_catalog_service_rel>
+</record_update>

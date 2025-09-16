@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_case_type_selection">
+    <sn_case_type_selection action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <case_type display_value="x_cdogs_ssp_case_dgs">8e8af168832fe2105b7e1530ceaad3ab</case_type>
+        <description/>
+        <id>ssp_cases</id>
+        <image/>
+        <name>SSP Cases</name>
+        <order>100</order>
+        <playbook_record_generator/>
+        <service_organizations_offering_service>all_service_organizations</service_organizations_offering_service>
+        <service_type>3</service_type>
+        <sys_class_name>sn_case_type_selection</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-20 18:43:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>91bafd28832fe2105b7e1530ceaad377</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SSP Cases</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>sn_case_type_selection_91bafd28832fe2105b7e1530ceaad377</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-20 18:43:17</sys_updated_on>
+        <table>x_cdogs_ssp_case_dgs</table>
+        <template/>
+    </sn_case_type_selection>
+</record_update>

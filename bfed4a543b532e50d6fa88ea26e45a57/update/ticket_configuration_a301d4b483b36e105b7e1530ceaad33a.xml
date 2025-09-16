@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="ticket_configuration">
+    <ticket_configuration action="INSERT_OR_UPDATE">
+        <action_widget display_value="Case Ticket Action">62267ab1c321120058879f2974d3aebd</action_widget>
+        <action_widget_param>{"view_type":"csm_standard_ticket"}</action_widget_param>
+        <active>true</active>
+        <advanced>false</advanced>
+        <description_field>description</description_field>
+        <info_fields>case,priority,product,stage,service</info_fields>
+        <info_widget/>
+        <info_widget_param/>
+        <show_description/>
+        <state_field>state</state_field>
+        <sys_class_name>ticket_configuration</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-09-02 15:56:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a301d4b483b36e105b7e1530ceaad33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_cdogs_ssp_case_dgs</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>ticket_configuration_a301d4b483b36e105b7e1530ceaad33a</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-09-02 15:56:50</sys_updated_on>
+        <table>x_cdogs_ssp_case_dgs</table>
+    </ticket_configuration>
+</record_update>

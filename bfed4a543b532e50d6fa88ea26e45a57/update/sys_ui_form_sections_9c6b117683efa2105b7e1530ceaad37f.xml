@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="9c6b117683efa2105b7e1530ceaad37f" sys_domain="global" table="x_cdogs_ccda_case_dgs" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a86b117683efa2105b7e1530ceaad39b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">9c6b117683efa2105b7e1530ceaad37f</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">586b117683efa2105b7e1530ceaad382</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:17</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2c6b117683efa2105b7e1530ceaad3ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">9c6b117683efa2105b7e1530ceaad37f</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">686b117683efa2105b7e1530ceaad3a4</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:17</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e86b117683efa2105b7e1530ceaad3b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">9c6b117683efa2105b7e1530ceaad37f</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">a06b117683efa2105b7e1530ceaad3ad</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:17</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e06b117683efa2105b7e1530ceaad3a4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Default view" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">9c6b117683efa2105b7e1530ceaad37f</sys_ui_form>
+            <sys_ui_section caption="Closure Information" display_value="Closure Information" name="x_cdogs_ccda_case_dgs" sys_domain="global" view="Default view">206b117683efa2105b7e1530ceaad39c</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:17</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_cdogs_ccda_case_dgs</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9c6b117683efa2105b7e1530ceaad37f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Default view</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+            <sys_update_name>sys_ui_form_sections_9c6b117683efa2105b7e1530ceaad37f</sys_update_name>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:17</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

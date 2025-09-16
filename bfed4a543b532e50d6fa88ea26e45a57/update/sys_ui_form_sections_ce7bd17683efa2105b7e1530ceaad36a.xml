@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="ce7bd17683efa2105b7e1530ceaad36a" sys_domain="global" table="x_cdogs_ssp_case_dgs" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c27b557683efa2105b7e1530ceaad347</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">4e7b557683efa2105b7e1530ceaad334</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:40</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>967b557683efa2105b7e1530ceaad38e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Application Information" display_value="Application Information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5e7b557683efa2105b7e1530ceaad386</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>167b557683efa2105b7e1530ceaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Applicant Information" display_value="Applicant Information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">0a7b557683efa2105b7e1530ceaad34f</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>827b557683efa2105b7e1530ceaad34f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Notes" display_value="Notes" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">4a7b557683efa2105b7e1530ceaad347</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:40</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1e7b557683efa2105b7e1530ceaad35d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Contributors" display_value="Contributors" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">9a7b557683efa2105b7e1530ceaad359</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d27b557683efa2105b7e1530ceaad373</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Resolution Information" display_value="Resolution Information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">927b557683efa2105b7e1530ceaad35e</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>6</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c67b557683efa2105b7e1530ceaad334</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Business Information" display_value="Business Information" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">0e7bd17683efa2105b7e1530ceaad36d</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:40</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>7</position>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:41</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>127b557683efa2105b7e1530ceaad37a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="Case" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">ce7bd17683efa2105b7e1530ceaad36a</sys_ui_form>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_cdogs_ssp_case_dgs" sys_domain="global" view="cd9c8e2b830b22105b7e1530ceaad353">5a7b557683efa2105b7e1530ceaad373</sys_ui_section>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:41</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_cdogs_ssp_case_dgs</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>Ravi.Ganivada</sys_created_by>
+            <sys_created_on>2025-08-27 16:12:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ce7bd17683efa2105b7e1530ceaad36a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>cd9c8e2b830b22105b7e1530ceaad353</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+            <sys_update_name>sys_ui_form_sections_ce7bd17683efa2105b7e1530ceaad36a</sys_update_name>
+            <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+            <sys_updated_on>2025-08-27 16:12:40</sys_updated_on>
+            <sys_user/>
+            <view display_value="Case" name="case">cd9c8e2b830b22105b7e1530ceaad353</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

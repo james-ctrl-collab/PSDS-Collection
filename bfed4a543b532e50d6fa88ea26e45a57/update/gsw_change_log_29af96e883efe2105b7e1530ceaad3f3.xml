@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="gsw_change_log">
+    <gsw_change_log action="INSERT_OR_UPDATE">
+        <change_date>2025-08-20 21:24:13</change_date>
+        <changed_by display_value="Ravi Ganivada">59835e6b838b22105b7e1530ceaad320</changed_by>
+        <content display_value="Set up environments on production">b5a6c4500ff42010310be3d1df767ec1</content>
+        <related_change_log_entry/>
+        <related_task_entry/>
+        <sys_class_name>gsw_change_log</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-20 21:24:13</sys_created_on>
+        <sys_id>29af96e883efe2105b7e1530ceaad3f3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2025-08-20 21:24:13</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>gsw_change_log_29af96e883efe2105b7e1530ceaad3f3</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-20 21:24:13</sys_updated_on>
+        <type>4</type>
+    </gsw_change_log>
+</record_update>

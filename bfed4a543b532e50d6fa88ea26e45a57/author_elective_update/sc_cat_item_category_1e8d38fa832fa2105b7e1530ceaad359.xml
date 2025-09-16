@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="DELETE">
+        <sc_cat_item display_value="SSP Cases">425c783a832fa2105b7e1530ceaad3b7</sc_cat_item>
+        <sc_category display_value="Services">4cb69d19c3921200b0449f2974d3ae69</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-27 14:01:53</sys_created_on>
+        <sys_id>1e8d38fa832fa2105b7e1530ceaad359</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services.SSP Cases</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>sc_cat_item_category_1e8d38fa832fa2105b7e1530ceaad359</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-27 14:01:53</sys_updated_on>
+    </sc_cat_item_category>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</application>
+        <file_path/>
+        <instance_id>20a42348db12f918ba7f684e1396191d</instance_id>
+        <instance_name>dev198398</instance_name>
+        <name>sc_cat_item_category_1e8d38fa832fa2105b7e1530ceaad359</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category"><sc_cat_item_category action="INSERT_OR_UPDATE"><sc_cat_item display_value="SSP Cases">425c783a832fa2105b7e1530ceaad3b7</sc_cat_item><sc_category display_value="Services">4cb69d19c3921200b0449f2974d3ae69</sc_category><sys_class_name>sc_cat_item_category</sys_class_name><sys_created_by>Ravi.Ganivada</sys_created_by><sys_created_on>2025-08-27 14:01:53</sys_created_on><sys_id>1e8d38fa832fa2105b7e1530ceaad359</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Services.SSP Cases</sys_name><sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package><sys_policy/><sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope><sys_update_name>sc_cat_item_category_1e8d38fa832fa2105b7e1530ceaad359</sys_update_name><sys_updated_by>Ravi.Ganivada</sys_updated_by><sys_updated_on>2025-08-27 14:01:53</sys_updated_on></sc_cat_item_category></record_update>]]></payload>
+        <payload_hash>1978498640</payload_hash>
+        <record_name>Services.SSP Cases</record_name>
+        <reverted_from/>
+        <source>870cb0b6832fa2105b7e1530ceaad37a</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-27 14:01:53</sys_created_on>
+        <sys_id>528d38fa832fa2105b7e1530ceaad35d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>198ebd5ca950000001</sys_recorded_at>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-27 14:01:53</sys_updated_on>
+        <type>Catalog Item Category</type>
+        <update_guid>168d38fa5a2fa210cd918932db779d5c</update_guid>
+        <update_guid_history>168d38fa5a2fa210cd918932db779d5c:1978498640</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Services.SSP Cases">26143203832f26105b7e1530ceaad324</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-08-28 17:18:24</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_category">sc_cat_item_category</sys_db_object>
+        <sys_id>052b703ce27e454c8577e16418ac8c41</sys_id>
+        <sys_metadata>1e8d38fa832fa2105b7e1530ceaad359</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Services.SSP Cases</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_scope_delete display_value="">2ff9896806a349f68c634c0f4dfd98e1</sys_scope_delete>
+        <sys_update_name>sc_cat_item_category_1e8d38fa832fa2105b7e1530ceaad359</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_category_1e8d38fa832fa2105b7e1530ceaad359">528d38fa832fa2105b7e1530ceaad35d</sys_update_version>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-08-28 17:18:24</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

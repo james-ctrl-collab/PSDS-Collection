@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_cdogs_ssp_case.SSPWorknoteUpdation</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>SSPWorknoteUpdation</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var SSPWorknoteUpdation = Class.create();
+SSPWorknoteUpdation.prototype = {
+    initialize: function() {},
+
+    updateWorkNote: function(tableName, sysId) {
+        var gr = new GlideRecord("" + tableName);
+        gr.addEncodedQuery('sys_id=' + sysId);
+        gr.addQuery('state', '10'); // This will custom case which is applicable for VIP.
+        gr.query();
+        if (gr.next()) { // If You find out that particular record
+            gr.work_notes = 'pls handle this case carefully, the caller is VIP!';
+            gr.update();
+        }
+    },
+
+    type: 'SSPWorknoteUpdation'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>Ravi.Ganivada</sys_created_by>
+        <sys_created_on>2025-09-16 17:45:05</sys_created_on>
+        <sys_id>47bf289d830076905b7e1530ceaad331</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>SSPWorknoteUpdation</sys_name>
+        <sys_package display_value="SSP Case" source="x_cdogs_ssp_case">bfed4a543b532e50d6fa88ea26e45a57</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="SSP Case">bfed4a543b532e50d6fa88ea26e45a57</sys_scope>
+        <sys_update_name>sys_script_include_47bf289d830076905b7e1530ceaad331</sys_update_name>
+        <sys_updated_by>Ravi.Ganivada</sys_updated_by>
+        <sys_updated_on>2025-09-16 17:45:05</sys_updated_on>
+    </sys_script_include>
+</record_update>
